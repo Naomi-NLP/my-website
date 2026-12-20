@@ -8,6 +8,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garant:ital,wght@0,300;0,400;0,500;0,600;0,700;1,300;1,400;1,600&family=DM+Sans:ital,opsz,wght@0,9..40,300;0,9..40,400;0,9..40,500;0,9..40,600;1,9..40,300&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@1,600;1,700&display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="styles.css" />
 </head>
 <body>
@@ -18,11 +19,14 @@
   <!-- ░░ TOP HEADER MENU ░░ -->
   <header class="topbar" id="topbar">
     <div class="topbar-inner">
+      <a href="index.html#home" class="topbar-brand">Joy Olusanya</a>
 
       <nav class="topbar-nav" id="topbarNav">
-        <a href="#intro"        class="tb-nav-link" data-section="intro">About Me</a>
+        <a href="#home"        class="tb-nav-link" data-section="home">Home</a>
+        <a href="about.html"     class="tb-nav-link">About Me</a>
         <a href="#news"         class="tb-nav-link" data-section="news">News</a>
         <a href="#publications" class="tb-nav-link" data-section="publications">Publications</a>
+        <a href="#awards"       class="tb-nav-link" data-section="awards">Awards</a>
         <a href="#talks"        class="tb-nav-link" data-section="talks">Talks</a>
         <a href="#teaching"     class="tb-nav-link" data-section="teaching">Teaching</a>
         <a href="#service"      class="tb-nav-link" data-section="service">Service</a>
@@ -30,6 +34,7 @@
         <a href="#projects"     class="tb-nav-link" data-section="projects">Projects</a>
         <a href="#mentorship"   class="tb-nav-link" data-section="mentorship">Mentorship</a>
         <a href="#blog"         class="tb-nav-link" data-section="blog">Blog</a>
+        <a href="contact.html"   class="tb-nav-link">Contact</a>
       </nav>
 
       <div class="topbar-controls">
@@ -47,139 +52,46 @@
   <!-- ░░ LAYOUT WRAPPER ░░ -->
   <div class="layout">
 
-    <!-- ════ SIDEBAR ════ -->
-    <aside class="sidebar" id="sidebar">
-      <div class="sidebar-inner">
-
-        <!-- Photo -->
-        <div class="sb-photo-wrap">
-          <div class="sb-photo-ring">
-            <img src="images/photo.jpg" alt="Joy Olusanya" class="sb-photo" />
-          </div>
-          <div class="sb-photo-glow" aria-hidden="true"></div>
-        </div>
-
-        <!-- Name + Title -->
-        <div class="sb-identity">
-          <h1 class="sb-name">Joy (Naomi) <em>Olusanya</em></h1>
-          <p class="sb-title"> Computational Linguist &amp; NLP Research Engineer</p>
-          <p class="sb-affil">Linguistics · African Languages · AI</p>
-        </div>
-
-        <!-- Contact Links -->
-        <div class="sb-links">
-          <a href="mailto:joynaomiolusanya@gmail.com" class="sb-link">
-            <span class="sb-link-icon">✉</span>
-            <span>joynaomiolusanya [at] gmail.com</span>
-          </a>
-          <a href="https://x.com/Naomi_Joy___" target="_blank" rel="noopener" class="sb-link">
-            <span class="sb-link-icon">𝕏</span>
-            <span>Twitter / X</span>
-          </a>
-          <a href="https://github.com/Naomi-NLP" target="_blank" rel="noopener" class="sb-link">
-            <span class="sb-link-icon">⌥</span>
-            <span>GitHub</span>
-          </a>
-          <a href="https://linkedin.com/in/joy-olusanya" target="_blank" rel="noopener" class="sb-link">
-            <span class="sb-link-icon">in</span>
-            <span>LinkedIn</span>
-          </a>
-          <a href="https://medium.com/@joynaomi81" target="_blank" rel="noopener" class="sb-link">
-            <span class="sb-link-icon">M</span>
-            <span>Medium</span>
-          </a>
-          <a href="https://scholar.google.com/citations?user=LqB6xIQAAAAJ&hl=en" target="_blank" rel="noopener" class="sb-link">
-            <span class="sb-link-icon">GS</span>
-            <span>Google Scholar</span>
-          </a>
-          <a href="https://huggingface.co/NaomiNLP" target="_blank" rel="noopener" class="sb-link">
-            <span class="sb-link-icon">🤗</span>
-            <span>Hugging Face</span>
-          </a>
-        </div>
-
-        <!-- CV -->
-        <a href="Joy Olusanya CV.pdf" target="_blank" rel="noopener" class="sb-cv-btn">
-          <span>↗</span> View CV
-        </a>
-
-        <!-- Theme Toggle (desktop) -->
-        <div class="sb-bottom">
-          <button class="theme-toggle sb-theme" id="themeToggleDesktop" aria-label="Toggle theme">
-            <span class="theme-icon theme-icon--dark">☀</span>
-            <span class="theme-icon theme-icon--light">☾</span>
-            <span class="sb-theme-label">Toggle theme</span>
-          </button>
-        </div>
-
-      </div>
-    </aside>
 
     <!-- ════ MAIN CONTENT ════ -->
     <main class="main-content">
 
-      <!-- ── About Me ── -->
-      <section id="intro" class="content-section">
-        <h2 class="cs-heading">About Me</h2>
-        <div class="cs-divider"></div>
+      <!-- ── Home ── -->
+      <section id="home" class="content-section ab-hero">
+        <div class="ab-inner">
+          <p class="ab-kicker">AI Research Engineer &amp; Linguist &nbsp;·&nbsp; Founder &amp; CEO, CLRLC</p>
+          <h1 class="ab-title">I build multilingual AI systems that make communication accessible to low-resource language communities.</h1>
 
-        <p>
-          Hi there👋! My name is Joy Naomi Olusanya. I am a linguist and NLP research engineer. I hold a Bachelor's degree in Linguistics from <strong>Obafemi Awolowo University, Nigeria</strong>. My research focuses on developing more efficient and robust NLP models for low-resource African languages. I engage in dataset curation, evaluation pipelines, and multilingual NLP systems with a focus on underrepresented and African languages.
-        </p>
+          <p class="ab-roles">Founder &amp; CEO at the <strong>Center for Low-Resource Languages and Cultures (CLRLC)</strong> · Open Science Contributor at <strong>Cohere</strong> · <strong>AMLD Africa Ambassador</strong></p>
 
-        <p>
-          My work spans automatic speech recognition (ASR), text-to-speech (TTS), machine translation (MT), code-switching, and code-mixing for low-resource African languages. I am particularly interested in computational linguistics, multilingual NLP, LLM evaluation, and culturally aware AI systems. More broadly, I am passionate about leveraging AI to preserve languages and cultures, expand digital inclusion, and advance responsible AI governance through impactful, community-grounded research.
-        </p>
-
-        <p>
-          I am also the Founder and CEO of the <strong>Center for Low-Resource Languages and Cultures (CLRLC)</strong>, an initiative dedicated to advancing research, building language resources, and strengthening communities around underrepresented languages worldwide.
-        </p>
-
-        <p>
-          Beyond research and engineering, I actively contribute to AI and NLP communities across Africa and beyond through teaching, mentorship, and community-driven initiatives. In 2025, I served as Workshop Chair for the CLRLC-LLMs Workshop at NeurIPS 2025, organised by the CLRLC community. I currently serve as Training Manager and NLP Researcher at Tonative, where I design curricula, oversee tutors and teach. I also mentor beginners in AI, particularly students transitioning from linguistics into NLP and language technology research.
-        </p>
-
-        <!-- Callout Banner -->
-        <div class="callout-banner">
-          <div class="callout-item">
-            <span class="callout-icon">🎓</span>
-            <div>
-              <strong>Seeking Graduate Positions</strong>
-              <p>Actively looking for Master's or PhD opportunities in NLP, computational linguistics, or AI for low-resource languages.</p>
-            </div>
+          <div class="ab-badges">
+            <span><b>5 papers</b>EMNLP, ICML, EACL, NeurIPS workshops</span>
+            <span><b>🏆 Best Poster</b>Deep Learning Indaba 2025</span>
+            <span><b>NeurIPS 2025</b>Scholar Award</span>
+            <span><b>Peer Reviewer</b>NeurIPS, ICML, DL Indaba 2025/26</span>
           </div>
-          <div class="callout-divider"></div>
-          <div class="callout-item">
-            <span class="callout-icon">🤝</span>
-            <div>
-              <strong>Open to Research Collaboration</strong>
-              <p>Always happy to collaborate on projects related to low-resource language technologies, multilingual NLP, AI safety, or dataset creation.</p>
-            </div>
-          </div>
-          <div class="callout-cta">
-            <a href="mailto:joynaomiolusanya@gmail.com" class="callout-btn">Get in Touch →</a>
-          </div>
-        </div>
 
-        <div class="intro-meta">
-          <div class="intro-meta-item">
-            <span class="intro-meta-label">Education</span>
-            <span>B.A. Linguistics — Obafemi Awolowo University, Nigeria (2021–2025)</span>
+          <div class="ab-btns">
+            <a href="#publications" class="ab-btn ab-btn-solid">View Research</a>
+            <a href="Joy Olusanya CV.pdf" target="_blank" rel="noopener" class="ab-btn">View CV</a>
+            <a href="contact.html" class="ab-btn">Contact Me</a>
           </div>
-          <div class="intro-meta-item">
-            <span class="intro-meta-label">Languages</span>
-            <span>Yorùbá (Native) · English (Fluent) · Nigerian Pidgin (Fluent) · German (Basic)</span>
-          </div>
+          <a href="about.html" class="ab-more">Learn more about me <span aria-hidden="true">→</span></a>
         </div>
       </section>
 
-      <!-- ── CV ── -->
-      <section id="cv" class="content-section cv-section">
-        <div class="cv-actions">
-          <a href="Joy Olusanya CV.pdf" target="_blank" rel="noopener" class="cv-btn-primary">
-            <span class="cv-btn-icon">↗</span>
-            View CV
-          </a>
+      <!-- ── About (preview on homepage) ── -->
+      <section id="about-preview" class="content-section abp-section">
+        <div class="ab-head">
+          <h2 class="cs-heading">About Me</h2>
+          <div class="cs-divider"></div>
+        </div>
+        <div class="ab-about">
+          <img src="images/photo.jpg" alt="Joy Olusanya" class="ab-photo" />
+          <div class="ab-text">
+            <p>Hi there👋! I'm <strong>Joy Olusanya</strong>, an AI research engineer and linguist building robust, trustworthy AI for underrepresented languages and healthcare. My research focuses on developing and evaluating multilingual AI systems that work across diverse languages and cultural contexts. My work spans multilingual NLP, machine translation, speech technology, code-switching, large language model evaluation, and vision-language models for medical imaging.</p>
+            <a href="about.html" class="ab-btn ab-btn-solid abp-btn">Read more about me →</a>
+          </div>
         </div>
       </section>
 
@@ -193,6 +105,19 @@
           <div class="news-year-group">
             <span class="news-year-label">2026</span>
             <div class="news-year-items">
+              <div class="news-entry">
+                <span class="news-month">Dec</span>
+                <div class="news-body">
+                  Selected for a fully funded online <strong>Certificate in AI for Africa</strong> program at <strong>Carnegie Mellon University Africa (CMU-Africa)</strong>, focusing on artificial intelligence, machine learning and Python for AI. The program starts January 2027.
+                </div>
+              </div>
+              <div class="news-entry">
+                <span class="news-month">Aug</span>
+                <div class="news-body">
+                  Featured as a guest on the <strong>Speaking Tongues Podcast</strong>, in the episode <em>"AI Can't Be Global If It Doesn't Speak African Languages"</em>, discussing why African languages need culturally grounded data and speech technology.
+                  <a href="https://speakingtonguespod.substack.com/p/ai-cant-be-global-if-it-doesnt-speak" target="_blank" rel="noopener" class="text-link">Listen to the episode →</a>
+                </div>
+              </div>
               <div class="news-entry">
                 <span class="news-month">June</span>
                 <div class="news-body">
@@ -302,8 +227,17 @@
         <div class="cs-divider"></div>
         <ul class="pub-list">
           <li>
+            <a href="https://arxiv.org/abs/2610.29968" target="_blank" rel="noopener" class="pub-title-link">CulturalRiddles: A Multicultural Benchmark of Riddles</a><br/>
+            My Chiffon Nguyen, Tianyi Hu, et al. (incl. <strong>Joy Olusanya</strong>)
+            <span class="pub-venue-inline">MRL Workshop @ EMNLP 2026</span>
+            <span class="pub-badge">2026</span>
+            <span class="pub-links">
+              <a href="https://arxiv.org/abs/2610.29968" target="_blank" rel="noopener" class="pub-ext-link">arXiv ↗</a>
+            </span>
+          </li>
+          <li>
             <a href="https://arxiv.org/abs/2609.04173" target="_blank" rel="noopener" class="pub-title-link">The Last Translation Benchmark</a><br/>
-            Vilém Zouhar, Niyati Bafna, et al.
+            Vilém Zouhar, Niyati Bafna, et al. (incl. <strong>Joy Olusanya</strong>)
             <span class="pub-venue-inline">arXiv preprint</span>
             <span class="pub-badge">2026</span>
             <span class="pub-links">
@@ -340,10 +274,28 @@
         </ul>
       </section>
 
+      <!-- ── Awards & Honours ── -->
+      <section id="awards" class="content-section">
+        <div class="sec-head">
+          <h2 class="cs-heading">Awards &amp; Honours</h2>
+          <div class="cs-divider"></div>
+        </div>
+        <div class="award-grid">
+          <div class="award-card"><span class="award-year">2026</span><h3>AMLD Africa Ambassador</h3><p>Applied Machine Learning Days Africa</p></div>
+          <div class="award-card"><span class="award-year">2025</span><h3>Best Poster Award</h3><p>Deep Learning Indaba 2025, Kigali, Rwanda</p></div>
+          <div class="award-card"><span class="award-year">2025</span><h3>NeurIPS 2025 Scholar Award</h3><p>Accommodation funding, NeurIPS 2025, Mexico City</p></div>
+          <div class="award-card"><span class="award-year">2025</span><h3>WiML Travel Funding Award</h3><p>Women in Machine Learning @ NeurIPS 2025</p></div>
+          <div class="award-card"><span class="award-year">2025</span><h3>Travel Grant</h3><p>Deep Learning Indaba 2025</p></div>
+        </div>
+      </section>
+
       <!-- ── Talks ── -->
       <section id="talks" class="content-section">
-        <h2 class="cs-heading">Talks</h2>
-        <div class="cs-divider"></div>
+        <div class="sec-head">
+          <h2 class="cs-heading">Talks</h2>
+          <div class="cs-divider"></div>
+          <p class="sec-sub">Invited talks, panels and poster presentations.</p>
+        </div>
 
         <div class="talks-grid">
 
@@ -710,9 +662,27 @@
         </ul>
       </section>
 
+      <!-- ── Contact (strip on homepage) ── -->
+      <section id="contact-strip" class="content-section cts-section">
+        <p class="ct-kicker">Contact Me</p>
+        <h2 class="cts-title">Hiring, collaboration <span>or speaking engagements?</span></h2>
+        <p class="ct-text">Research and engineering roles, research collaborations, talks and panels.</p>
+        <a href="contact.html" class="ct-btn">Contact Me</a>
+      </section>
+
       <!-- ── Footer ── -->
-      <footer class="main-footer">
-        <p>© 2025 Joy Olusanya · Building AI that speaks Africa's voices.</p>
+      <footer class="main-footer site-footer">
+        <div class="ft-links">
+          <a href="Joy Olusanya CV.pdf" target="_blank" rel="noopener">CV</a>
+          <a href="mailto:joynaomiolusanya@gmail.com">Email</a>
+          <a href="https://github.com/Naomi-NLP" target="_blank" rel="noopener">GitHub</a>
+          <a href="https://scholar.google.com/citations?user=LqB6xIQAAAAJ&hl=en" target="_blank" rel="noopener">Google Scholar</a>
+          <a href="https://linkedin.com/in/joy-olusanya" target="_blank" rel="noopener">LinkedIn</a>
+          <a href="https://huggingface.co/NaomiNLP" target="_blank" rel="noopener">Hugging Face</a>
+          <a href="https://medium.com/@joynaomi81" target="_blank" rel="noopener">Medium</a>
+          <a href="https://x.com/naomie_ee" target="_blank" rel="noopener">X / Twitter</a>
+        </div>
+        <p>© 2026 Joy Olusanya · Building AI that speaks Africa's voices.</p>
       </footer>
 
     </main>

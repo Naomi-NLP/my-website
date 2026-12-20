@@ -35,7 +35,7 @@ const LANG_WORDS = [
 // ─── 2. SIDEBAR ACTIVE NAV ────────────────────────────────────
 
 (function initTopbarNav() {
-  const links    = document.querySelectorAll('.tb-nav-link');
+  const links    = document.querySelectorAll('.tb-nav-link, .sb-nav-link');
   const sections = document.querySelectorAll('.content-section[id]');
   if (!links.length || !sections.length) return;
 
@@ -43,8 +43,8 @@ const LANG_WORDS = [
     entries.forEach(e => {
       if (e.isIntersecting) {
         links.forEach(l => l.classList.remove('active'));
-        const active = document.querySelector(`.tb-nav-link[href="#${e.target.id}"]`);
-        if (active) active.classList.add('active');
+        document.querySelectorAll(`.tb-nav-link[href="#${e.target.id}"], .sb-nav-link[href="#${e.target.id}"]`)
+          .forEach(a => a.classList.add('active'));
       }
     });
   }, { rootMargin: '-30% 0px -60% 0px' });
@@ -202,4 +202,48 @@ const LANG_WORDS = [
       transition: transform 0.3s ease, opacity 0.3s ease;
     `;
   });
+})();
+
+
+// ─── 7. HERO TYPING EFFECT ───────────────────────────────────
+
+(function initTyping() {
+  const title = document.querySelector('.ab-title');
+  if (!title) return;
+  const text = title.textContent;
+  title.setAttribute('aria-label', text);
+  title.textContent = '';
+
+  // Words are no-wrap groups; the spaces between them stay as normal text so lines still break
+  const chars = [];
+  const words = text.split(' ');
+  words.forEach((w, wi) => {
+    const word = document.createElement('span');
+    word.className = 'tw-word';
+    [...w].forEach(ch => {
+      const s = document.createElement('span');
+      s.className = 'tw-char';
+      s.setAttribute('aria-hidden', 'true');
+      s.textContent = ch;
+      word.appendChild(s);
+      chars.push(s);
+    });
+    title.appendChild(word);
+    if (wi < words.length - 1) title.appendChild(document.createTextNode(' '));
+  });
+  const caret = document.createElement('span');
+  caret.className = 'tw-caret';
+  caret.setAttribute('aria-hidden', 'true');
+  title.appendChild(caret);
+
+  let i = 0;
+  const step = () => {
+    if (i < chars.length) {
+      chars[i++].classList.add('on');
+      setTimeout(step, 38);
+    } else {
+      caret.classList.add('done');
+    }
+  };
+  setTimeout(step, 300);
 })();
