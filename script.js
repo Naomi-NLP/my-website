@@ -146,14 +146,19 @@ const LANG_WORDS = [
   const KEY  = 'joy-theme';
   const body = document.body;
 
-  // Restore saved preference on load
-  if (localStorage.getItem(KEY) === 'light') {
+  // Clear the old "remember forever" setting
+  localStorage.removeItem(KEY);
+
+  // Default is dark. Keep light only during this visit (same tab)
+  if (sessionStorage.getItem(KEY) === 'light') {
     body.classList.add('light-mode');
+  } else {
+    body.classList.remove('light-mode');
   }
 
   function toggle() {
     const isLight = body.classList.toggle('light-mode');
-    localStorage.setItem(KEY, isLight ? 'light' : 'dark');
+    sessionStorage.setItem(KEY, isLight ? 'light' : 'dark');
   }
 
   // Wire every button with class theme-toggle
