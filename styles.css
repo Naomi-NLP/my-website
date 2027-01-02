@@ -3050,3 +3050,12 @@ body.light-mode .news-entry::before { background: #f7f4ec; }
 /* Buttons: navy text on sky blue in dark mode, white text in light mode */
 .ab-btn-solid, .ct-btn, .service-full-link { color: #0f1a2b !important; }
 body.light-mode .ab-btn-solid, body.light-mode .ct-btn, body.light-mode .service-full-link { color: #fff !important; }
+
+/* Hero badges: 5 boxes, one clean line each */
+@media (min-width: 1100px) {
+  .ab-badges {
+    width: max-content; max-width: 96vw;
+    position: relative; left: 50%; transform: translateX(-50%);
+  }
+  .ab-badges span { white-space: nowrap; padding: 10px 16px; }
+}
